@@ -2,7 +2,7 @@
 
 ***
 
-# Public functions # 
+# Public Functions # 
 
 * [create_circle](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxcreate_circleint-radius)(_int radius_)
 * [create_rectangle](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxcreate_rectangleint-rows_len-int-columns_len)(_int rows_len, int columns_len_)
