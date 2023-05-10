@@ -20,7 +20,7 @@
 
 ## hit_boxes_matrix : int** ##
 
-Output 2-demensional array , size of which always is (_n; 2_), where _n_ - [processed_columns](). 
+Output 2-demensional array , size of which always is (_n; 2_), where _n_ - [processed_columns](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#processed_columns--int). 
 
 First element _i-th_ row contains quantity of empty cells before current iterated hit-box element. 
 
