@@ -4,15 +4,15 @@
 
 # Public functions # 
 
-* [create_circle]()(_int radius_)
-* [create_rectangle]()(_int rows_len, int columns_len_)
-* [create_single]()()
-* [scale]()(_float multiplicand_)
-* [set_geometry]()(_int x_0, int y_0, int w, int h_)
-* [set_position]()(_int x_0, int y_0_)
-* [set_size]()(_int w, int h_)
-* [reset]()()
-* [rotate]()(_float degree_)
+* [create_circle](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation/_edit#hitboxcreate_circleint-radius)(_int radius_)
+* [create_rectangle](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation/_edit#hitboxcreate_rectangleint-rows_len-int-columns_len)(_int rows_len, int columns_len_)
+* [create_single](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation/_edit#hitboxcreate_single)()
+* [scale](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation/_edit#hitboxscalefloat-multiplicand)(_float multiplicand_)
+* [set_geometry](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation/_edit#hitboxset_geometryint-x_0-int-y_0-int-w-int-h)(_int x_0, int y_0, int w, int h_)
+* [set_position](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation/_edit#hitboxset_positionint-x_0-int-y_0)(_int x_0, int y_0_)
+* [set_size](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation/_edit#hitboxset_sizeint-w-int-h)(_int w, int h_)
+* [reset](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation/_edit#hitboxreset)()
+* [rotate](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation/_edit#hitboxrotatefloat-degree)(_float degree_)
 
 ***
 
