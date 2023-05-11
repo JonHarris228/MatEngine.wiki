@@ -80,7 +80,27 @@ Height of each cell only of processed matrix (not of hit-box).
 
 ## Hitbox::create_circle(_int radius_) ##
 
+Generate _paternal matrix_, _processed matrix_ and [_hit-box_]() in circle form with a given radius.
 
+This function used to initialization work with _hit-box_.
+
+> Recommended to use this function only ones while initializing class object.
+
+**Usage example**
+```cpp
+#include <HitBox.h>
+
+class Object: Hitbox{    // Inheritance by class "Object" of class "Hitbox"
+    Object(){    // Constructor of class
+        int radius = 5;
+        create_circle(radius);    // Creating matrices and hit-box in circle form with radius of 5
+    }
+}
+
+void main(){
+    Object circle_obj;    // Constructor gets called automatically when we create the object of the class
+}
+```
 
 ## Hitbox::create_rectangle(_int rows_len, int columns_len_) ##
 
