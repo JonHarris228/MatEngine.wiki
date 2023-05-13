@@ -80,13 +80,18 @@ Height of each cell only of processed matrix (not of hit-box).
 
 ## Hitbox::create_circle(_int radius_) ##
 
-Generate _paternal matrix_, _processed matrix_ and [_hit-box_]() in circle form with a given radius.
+Generate _paternal matrix_, _processed matrix_ and [_hit-box_](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hit_boxes_matrix--int) in circle form with a given radius.
 
 This function used to initialization work with _hit-box_.
 
 > Recommended to use this function only ones while initializing class object.
 
-**Usage example**
+**Parameters:**
+
+* _radius : int_ - radius(measurement value - quantity of cells), which describe circle form of matrices and hit-box.
+
+**Usage example:**
+
 ```cpp
 #include <HitBox.h>
 
@@ -104,12 +109,58 @@ void main(){
 
 ## Hitbox::create_rectangle(_int rows_len, int columns_len_) ##
 
+Generate _paternal matrix_, _processed matrix_ and [_hit-box_](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hit_boxes_matrix--int) in rectangle form with a given quantity of rows and columns.
 
+This function used to initialization work with _hit-box_.
+
+> Recommended to use this function only ones while initializing class object.
+
+**Parameters:**
+
+* _rows_len : int_ - quantity of rows(measurement value - quantity of cells) in matrices and hit-box.
+* _columns_len : int_ - quantity of columns(measurement value - quantity of cells) in matrices and hit-box.
+
+**Usage example:**
+
+```cpp
+#include <HitBox.h>
+
+class Object: Hitbox{    // Inheritance by class "Object" of class "Hitbox"
+    Object(){    // Constructor of class
+        int rows = 7;
+        int columns = 10;
+        create_rectangle(rows, columns);    // Creating matrices and hit-box in rectangle form (7x10)
+    }
+}
+
+void main(){
+    Object rectangle_obj;    // Constructor gets called automatically when we create the object of the class
+}
+```
 
 ## Hitbox::create_single() ##
 
+Generate _paternal matrix_, _processed matrix_ and [_hit-box_](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hit_boxes_matrix--int) in size of one cell.
 
+This function used to initialization work with _hit-box_.
 
+> Recommended to use this function only ones while initializing class object.
+
+**Usage example:**
+
+```cpp
+#include <HitBox.h>
+
+class Object: Hitbox{    // Inheritance by class "Object" of class "Hitbox"
+    Object(){    // Constructor of class
+        create_single();    // Creating matrices and hit-box in size of single cell
+    }
+}
+
+void main(){
+    Object simple_obj;    // Constructor gets called automatically when we create the object of the class
+}
+```
 
 ## Hitbox::scale(_float multiplicand_) ##
 
