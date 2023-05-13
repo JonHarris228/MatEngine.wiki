@@ -2,17 +2,18 @@
 
 ***
 
-# Public Functions # 
-
-* [create_circle](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxcreate_circleint-radius)(_int radius_)
-* [create_rectangle](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxcreate_rectangleint-rows_len-int-columns_len)(_int rows_len, int columns_len_)
-* [create_single](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxcreate_single)()
-* [scale](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxscalefloat-multiplicand)(_float multiplicand_)
-* [set_geometry](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxset_geometryint-x_0-int-y_0-int-w-int-h)(_int x_0, int y_0, int w, int h_)
-* [set_position](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxset_positionint-x_0-int-y_0)(_int x_0, int y_0_)
-* [set_size](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxset_sizeint-w-int-h)(_int w, int h_)
-* [reset](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxreset)()
-* [rotate](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxrotatefloat-degree)(_float degree_)
+# Public Functions #
+| | | 
+|----:|:--------|
+| void | [create_circle](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxcreate_circleint-radius)(_int radius_) |
+| void | [create_rectangle](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxcreate_rectangleint-rows_len-int-columns_len)(_int rows_len, int columns_len_) |
+| void | [create_single](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxcreate_single)() |
+| void | [scale](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxscalefloat-multiplicand)(_float multiplier_) |
+| void | [set_geometry](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxset_geometryint-x_0-int-y_0-int-w-int-h)(_int x_0, int y_0, int w, int h_) |
+| void | [set_position](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxset_positionint-x_0-int-y_0)(_int x_0, int y_0_) |
+| void | [set_size](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxset_sizeint-w-int-h)(_int w, int h_) |
+| void | [reset](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxreset)() |
+| void | [rotate](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxrotatefloat-degree)(_float degree_) |
 
 ***
 
@@ -162,11 +163,60 @@ void main(){
 }
 ```
 
-## Hitbox::scale(_float multiplicand_) ##
+## Hitbox::scale(_float multiplier_) ##
 
+Scaling [_processed_width_](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#processed_width--int) and [_processed_height_](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#processed_height--int) via multiplication [_height_](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#height--int) and [_width_](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#width--int) on given _multiplier_.
 
+> Before use this function, its needed to initialize matrices\`s and hit-box\`s sizes via [_set_size_](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxset_sizeint-w-int-h), [_set_geometry_](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxset_geometryint-x_0-int-y_0-int-w-int-h) or manually.\
+Also look at [_reset_](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxreset).
+
+**Parameters:**
+
+* _multiplier : float_ - multiplier by which  _width_ and _height_ will be multiplied. Value of 0 or less will broke code.
+
+**Usage example:**
+
+```cpp
+#include <HitBox.h>
+#include <iostream>
+
+class Object: Hitbox{    // Inheritance by class "Object" of class "Hitbox"
+    Object(){    // Constructor of class
+        int rows = 7;
+        int columns = 10;
+        create_rectangle(rows, columns);
+    }
+}
+
+void main(){
+    Object rectangle_obj;
+    rectangle_obj.set_size(3, 2);    // initializing matrices sizes
+    std::cout << rectangle_obj.processed_width << ' ' << rectangle_obj.processed_height << '\n';
+    // Output: 3 2
+
+    rectangle_obj.scale(2.7);
+    std::cout << rectangle_obj.processed_width << ' ' << rectangle_obj.processed_height << '\n';
+    // Output: 8 5
+
+    rectangle_obj.scale(1.);    // or use rectangle_obj.reset(), which is better
+    std::cout << rectangle_obj.processed_width << ' ' << rectangle_obj.processed_height << '\n';
+    // Output: 3 2
+
+    rectangle_obj.scale(0.5);
+    std::cout << rectangle_obj.processed_width << ' ' << rectangle_obj.processed_height << '\n';
+    // Output: 2 1
+}
+```
 
 ## Hitbox::set_geometry(_int x_0, int y_0, int w, int h_) ##
+
+
+
+**Parameters:**
+
+
+
+**Usage example:**
 
 
 
@@ -174,7 +224,23 @@ void main(){
 
 
 
+**Parameters:**
+
+
+
+**Usage example:**
+
+
+
 ## Hitbox::set_size(_int w, int h_) ##
+
+
+
+**Parameters:**
+
+
+
+**Usage example:**
 
 
 
@@ -182,6 +248,18 @@ void main(){
 
 
 
+**Usage example:**
+
+
+
 ## Hitbox::rotate(_float degree_) ##
+
+
+
+**Parameters:**
+
+
+
+**Usage example:**
 
 
