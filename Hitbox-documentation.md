@@ -184,13 +184,13 @@ class Object: Hitbox{    // Inheritance by class "Object" of class "Hitbox"
     Object(){    // Constructor of class
         int rows = 7;
         int columns = 10;
-        create_rectangle(rows, columns);
+        create_rectangle(rows, columns);    // Initialize work with hit-box
     }
 }
 
 void main(){
     Object rectangle_obj;
-    rectangle_obj.set_size(3, 2);    // initializing matrices sizes
+    rectangle_obj.set_size(3, 2);    // Initializing matrices sizes
     std::cout << rectangle_obj.processed_width << ' ' << rectangle_obj.processed_height << '\n';
     // Output: 3 2
 
@@ -210,15 +210,38 @@ void main(){
 
 ## Hitbox::set_geometry(_int x_0, int y_0, int w, int h_) ##
 
+Set hit-box size and position.
 
+> Also look at [_set_position_](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation/_edit#hitboxset_positionint-x_0-int-y_0) and [_set_size_](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation/_edit#hitboxset_sizeint-w-int-h).
 
 **Parameters:**
 
-
+* _x_0 : int_ - value , that assign to [_x0_](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#x0--int) and [_processed_x0_](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#processed_x0--int).
+* _y_0 : int_ - value , that assign to [_y0_](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#y0--int) and [_processed_y0_](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#processed_y0--int).
+* _w : int_ - value , that assign to [_width_](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#width--int) and [_processed_width_](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#processed_width--int).
+* _h : int_ - value , that assign to [_height_](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#height--int) and [_processed_height_](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#processe_height--int).
 
 **Usage example:**
 
+```cpp
+#include <HitBox.h>
 
+class Object: Hitbox{    // Inheritance by class "Object" of class "Hitbox"
+    Object(){    // Constructor of class
+        int rows = 7;
+        int columns = 10;
+        create_rectangle(rows, columns);    // Initialize work with hit-box
+    }
+}
+
+void main(){
+    Object rectangle_obj;
+    x0 = 10;
+    y0 = 5;
+    width = 20;
+    height = 5;
+    rectangle_obj.set_geometry(x0, y0, width, height);
+```
 
 ## Hitbox::set_position(_int x_0, int y_0_) ##
 
