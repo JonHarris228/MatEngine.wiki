@@ -9,9 +9,9 @@
 | void | [create_rectangle](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxcreate_rectangleint-rows_len-int-columns_len)(_int rows_len, int columns_len_) |
 | void | [create_single](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxcreate_single)() |
 | void | [scale](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxscalefloat-multiplier)(_float multiplier_) |
-| void | [set_geometry](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxset_geometryint-x_0-int-y_0-int-w-int-h)(_int x_0, int y_0, int w, int h, bool change_processed_values = true_) |
-| void | [set_position](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxset_positionint-x_0-int-y_0)(_int x_0, int y_0, bool change_processed_values = true_) |
-| void | [set_size](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxset_sizeint-w-int-h)(_int w, int h, bool change_processed_values = true_) |
+| void | [set_geometry](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxset_geometryint-x_0-int-y_0-int-w-int-h-bool-change_processed_values--true)(_int x_0, int y_0, int w, int h, bool change_processed_values = true_) |
+| void | [set_position](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxset_positionint-x_0-int-y_0-bool-change_processed_values--true)(_int x_0, int y_0, bool change_processed_values = true_) |
+| void | [set_size](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxset_sizeint-w-int-h-bool-change_processed_values--true)(_int w, int h, bool change_processed_values = true_) |
 | void | [reset](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxreset)() |
 | void | [rotate](https://github.com/JonHarris228/MatEngine/wiki/Hitbox-documentation#hitboxrotatefloat-degree)(_float degree_) |
 
